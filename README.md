@@ -75,7 +75,7 @@ Exemple de contenu :
 DB_USER=votre_utilisateur
 DB_PASSWORD=votre_mot_de_passe
 DB_HOST=localhost
-DB_PORT=5432
+DB_PORT=XXXX
 DB_NAME=votre_bdd
 DB_SCHEMA=ref_cadastre_nn
 DEPARTEMENT=29
